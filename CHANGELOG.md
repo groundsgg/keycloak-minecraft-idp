@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.3.3](https://github.com/groundsgg/keycloak-minecraft-idp/compare/v1.3.2...v1.3.3) (2026-12-06)
+
+
+### Bug Fixes
+
+* bump com.diffplug.spotless from 8.11.0 to 8.12.0 ([#85](https://github.com/groundsgg/keycloak-minecraft-idp/issues/85)) ([91c342d](https://github.com/groundsgg/keycloak-minecraft-idp/commit/91c342dc3c947746e578fd4dc9afa34d96177f75))
+* bump gradle-wrapper from 9.9.1 to 9.9.2 ([#84](https://github.com/groundsgg/keycloak-minecraft-idp/issues/84)) ([cb68e47](https://github.com/groundsgg/keycloak-minecraft-idp/commit/cb68e47d172a8385fabb2015e67a5db2945b9cfc))
+
 ## [1.3.2](https://github.com/groundsgg/keycloak-minecraft-idp/compare/v1.3.1...v1.3.2) (2026-11-16)
 
 
