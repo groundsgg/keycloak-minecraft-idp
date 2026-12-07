@@ -27,7 +27,7 @@ dependencies {
     compileOnly("com.fasterxml.jackson.core:jackson-databind")
     compileOnly("org.jboss.logging:jboss-logging")
     implementation("org.bouncycastle:bcpkix-jdk18on:1.87")
-    implementation("com.nimbusds:nimbus-jose-jwt:10.10")
+    implementation("com.nimbusds:nimbus-jose-jwt:10.11")
     testImplementation(platform("org.keycloak:keycloak-parent:$keycloakVersion"))
     testImplementation("org.keycloak:keycloak-server-spi")
     testImplementation("org.keycloak:keycloak-server-spi-private")
